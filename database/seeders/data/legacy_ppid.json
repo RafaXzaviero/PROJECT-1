@@ -1,0 +1,760 @@
+{
+  "copied_pdfs": {
+    "UU_No_14_Tahun_2008.pdf": {
+      "path": "dokumen/UU_No_14_Tahun_2008.pdf",
+      "size": 183905
+    },
+    "laporan-PPID-2019.pdf": {
+      "path": "dokumen/laporan-PPID-2019.pdf",
+      "size": 2101549
+    },
+    "buktiserahterimaLaporanPPID.pdf": {
+      "path": "dokumen/buktiserahterimaLaporanPPID.pdf",
+      "size": 218562
+    },
+    "laporan-PPID-2020.pdf": {
+      "path": "dokumen/laporan-PPID-2020.pdf",
+      "size": 7212922
+    },
+    "SK-SPP-2021.pdf": {
+      "path": "dokumen/SK-SPP-2021.pdf",
+      "size": 682907
+    },
+    "SOP-Fasilitasi-Sengketa-Informasi-Publik.pdf": {
+      "path": "dokumen/SOP-Fasilitasi-Sengketa-Informasi-Publik.pdf",
+      "size": 506623
+    },
+    "SOP-Penanganan-Keberatan-Informasi-Publik.pdf": {
+      "path": "dokumen/SOP-Penanganan-Keberatan-Informasi-Publik.pdf",
+      "size": 706011
+    },
+    "SOP-Penyusunan-daftar-Informasi-dan-Dokumentasi-Publik.pdf": {
+      "path": "dokumen/SOP-Penyusunan-daftar-Informasi-dan-Dokumentasi-Publik.pdf",
+      "size": 683801
+    },
+    "SOP-Permohonan-Informasi-Publik.pdf": {
+      "path": "dokumen/SOP-Permohonan-Informasi-Publik.pdf",
+      "size": 545274
+    },
+    "SOP-Uji-Konsekuensi-Informasi-Publik.pdf": {
+      "path": "dokumen/SOP-Uji-Konsekuensi-Informasi-Publik.pdf",
+      "size": 552482
+    },
+    "dip-berkala-2020.pdf": {
+      "path": "dokumen/dip-berkala-2020.pdf",
+      "size": 42482
+    },
+    "dip-setiap-saat-2020.pdf": {
+      "path": "dokumen/dip-setiap-saat-2020.pdf",
+      "size": 46240
+    },
+    "dip-dikecualikan-2020.pdf": {
+      "path": "dokumen/dip-dikecualikan-2020.pdf",
+      "size": 19574
+    },
+    "kebijakan-covid19.pdf": {
+      "path": "dokumen/kebijakan-covid19.pdf",
+      "size": 1411853
+    }
+  },
+  "dip_items": [
+    {
+      "klasifikasi": "berkala",
+      "kode": "a",
+      "kelompok": "Informasi tentang Profil BAPPEDA",
+      "judul": "Struktur \nOrganisasi \ndan Profil \nBAPPEDA",
+      "ringkasan": "Struktur Organisasi berdasarkan Pergub No. 18 Tahur\n2021 tentang Organisasi dan Tata Kerja Badan\nPerencanaan Pembangunan, Penelitian, dan\nPengembangan Daerah Provinsi Jawa Tengah.\nSebagai Berikut :\n1. Kepala Badan \n2. Sekretariat \n3. Bidang Pemerintahan Dan Sosial Budaya; \n4. Bidang Perekonomian; \n5. Bidang Infrastruktur Dan Pengembangan \nWilayah;\n6. Bidang Penyusunan Program, Monitoring Dan\nEvaluasi Pembangunan; \n7. Bidang Pengkajian Dan Pengembangan; \n8. Kelomook Jabatan Funasional.",
+      "tahun_pembuatan": "2023",
+      "jangka_waktu": "5 tahun",
+      "format_tersedia": "Softcopy \n& \nHardcopy",
+      "pejabat_penguasa": "Sekretaris",
+      "penanggung_jawab": "Kasubbag \nUmum dan \nKepegawaian",
+      "media_url": "https://bappeda.jatengprov.go.id/struktur-organisasi/",
+      "urutan": 1
+    },
+    {
+      "klasifikasi": "berkala",
+      "kode": "b",
+      "kelompok": "Informasi tentang Profil BAPPEDA",
+      "judul": "Sumber Daya \nManusla yg \ndlmlllkl",
+      "ringkasan": "Komposisi Pegawai Badan Perencanaan\nPembangunan, Penelitian dan Pengembangan\nDaerah Provlnsl Jawa Tengah. Sebagal berikut :\na. Berdasarkan jenis kelamin :\n1) Laki - laki : 139 orang \n2) Perempuan : 99 orang \nb. Berdasarkan Pendidlkan :\n1) 53 : 3orang \n2) S2: 64 orang\n3) S1 : 111 orang\n4) D3 : 12 orang\n5) SMA: 45 orang\n6) SMP: 3 orang\nTotal SOM s.d Februari 2023 adalah 238 orang",
+      "tahun_pembuatan": "2023",
+      "jangka_waktu": "5 tahun",
+      "format_tersedia": "Softcopy \n& \nHardcopy",
+      "pejabat_penguasa": "Sekretaris",
+      "penanggung_jawab": "Kasubbag \nUmum dan \nKepegawaian",
+      "media_url": "https://bappeda.jatengprov.go.id/pejabat-bappeda/",
+      "urutan": 2
+    },
+    {
+      "klasifikasi": "berkala",
+      "kode": "c",
+      "kelompok": "Informasi tentang Profil BAPPEDA",
+      "judul": "Tugas, \nwewenang \ndan fungsi \nSesualkan \ndengan \npergub",
+      "ringkasan": "Tugas : \nBappeda Prov. Jateng mempunyal tugas membantu\nGubernur melaksanakan pemerintahan bldang\npemerintahan dan sosial budaya, bidang\nperekonomlan, \nbidang \ninfrastruktur \ndan \npengembangan wllayah, bldang penyusunan\nprogram, monitoring dan evaluasl pembangunan,\nbldang riset dan pengembangan, dan bidang inovasi \ndan teknologl yang menjadi kewenangan Daerah dan \ntugas pembantuan yang dltugaskan kepada Daerah \nserta tugas Gubemur sebagai wakil pemerintah pusat \ndi bldang perencanaan pembangunan daerah. \nFungsi : \na. penyusunan kebljakan teknis di bldang\nperencanaan, penelitian dan pengembangan;\nb. pelaksanaan tugas dukungan teknis di bldang\nperencanaan, penelitian dan pengembangan; \nc. pemantauan, evaluasl, dan pelaporan\npelaksanaan tugas dukungan teknis di bldang\nperencanaan dan penelitian pengembangan;\nd. Pelaksanaan tugas Gubemur sebagai wakil\npemerintah pusat di bidang perencanaan\npembangunan daerah; \ne. pembinaan teknis penyelenggaraan fungsi\npenunjang Urusan Pemerintahan Daerah di\nbidang perencanaan pembangunan, penelitlan\ndan pengembangan; \nf. pelaksanaan fungsi lain yang dlberikan oleh\nGubemur, sesuai tugas dan fungsinya.",
+      "tahun_pembuatan": "2023",
+      "jangka_waktu": "5 tahun",
+      "format_tersedia": "Softcopy \n& \nHardcopy",
+      "pejabat_penguasa": "Sekretaris",
+      "penanggung_jawab": "Kasubbag \nUmum dan \nKepegawalan",
+      "media_url": "https://bappeda.jatengprov.go.id/tentang-kami/2683-2/",
+      "urutan": 3
+    },
+    {
+      "klasifikasi": "berkala",
+      "kode": "a",
+      "kelompok": "Ringkasan Program dan Kegiatan Bappeda",
+      "judul": "Nama\nProgram dan\nKegiatan",
+      "ringkasan": "Informasl program prioritas Badan Perencanaan \nPembangunan, Penelltian dan Pengembangan \nDaerah Provins! Jawa Tengah untuk mendukung \ntercapalnya tujuan pembangunan daerah Tahun \n2023",
+      "tahun_pembuatan": "2023",
+      "jangka_waktu": "2 Tahun",
+      "format_tersedia": "Softcopy \n& \nHardcopy",
+      "pejabat_penguasa": "Sekretaris",
+      "penanggung_jawab": "Kasubbag \nProgram \nInternal",
+      "media_url": "https://bappeda.jatengprov.go.id/anggaran/rencana-kerja-operasional-rko/",
+      "urutan": 4
+    },
+    {
+      "klasifikasi": "berkala",
+      "kode": "b",
+      "kelompok": "Ringkasan Program dan Kegiatan Bappeda",
+      "judul": "Penanggung \njawab dan\npelaksana\nprogram",
+      "ringkasan": "Memuat Informasi nama para penanggung jawab dan \nPelaksana Program Prioritas dl Bappeda Provins! \nJawa Tengah Tahun 2023 mulai dari kuasa pengguna \nanggaran, Pejabat Pelaksana Teknis Kegiatan {PPTK) \ndan bendahara.",
+      "tahun_pembuatan": "2023",
+      "jangka_waktu": "2 Tahun",
+      "format_tersedia": "Softcopy \n& \nHardcopy",
+      "pejabat_penguasa": "Sekretaris",
+      "penanggung_jawab": "Kasubbag \nProgram \nInternal",
+      "media_url": "https://bappeda.jatengprov.go.id/anggaran/rencana-kerja-operasional-rko/",
+      "urutan": 5
+    },
+    {
+      "klasifikasi": "berkala",
+      "kode": "c",
+      "kelompok": "Ringkasan Program dan Kegiatan Bappeda",
+      "judul": "Target dan\ncapalan\nprogram\ndan kegiatan",
+      "ringkasan": "Informasi tentang target dan capalan pelaksanaan \nprogram dan kegiatan prioritas di lingkungan \nBappeda Provinsi Jawa Tengah tahun 2023 \ndilaporkan progres setlap bulan dan menghadlrkan \nseluruh pimpinan eselon II dan eselon III.",
+      "tahun_pembuatan": "2023",
+      "jangka_waktu": "2 Tahun",
+      "format_tersedia": "Softcopy \n& \nHardcopy",
+      "pejabat_penguasa": "Sekretaris",
+      "penanggung_jawab": "Kasubbag \nProgram \nInternal",
+      "media_url": "https://bappeda.jatengprov.go.id/anggaran/rencana-kerja-operasional-rko/",
+      "urutan": 6
+    },
+    {
+      "klasifikasi": "berkala",
+      "kode": "d",
+      "kelompok": "Ringkasan Program dan Kegiatan Bappeda",
+      "judul": "Jadwal\npelaksanaan\nprogram dan\nkegiatan",
+      "ringkasan": "Informasl tentang rencana jadwal pelaksanaan \nprogram dan kegiatan utama yang dluraikan tiap-tiap \nbulan di Bappeda Provins! Jawa Tengah beserta \nprogres setiap bulan dan dilaporkan kepada kepala \nBappeda Provinsi Jawa Tengah.",
+      "tahun_pembuatan": "2023",
+      "jangka_waktu": "2 Tahun",
+      "format_tersedia": "Softcopy \n& \nHardcopy",
+      "pejabat_penguasa": "Sekretaris",
+      "penanggung_jawab": "Kasubbag \nProgram \nInternal",
+      "media_url": "https://bappeda.jatengprov.go.id/anggaran/rencana-kerja-operasional-rko/",
+      "urutan": 7
+    },
+    {
+      "klasifikasi": "berkala",
+      "kode": "e",
+      "kelompok": "Ringkasan Program dan Kegiatan Bappeda",
+      "judul": "Nilai \nAnggaran",
+      "ringkasan": "Nilai Anggaran program & kegiatan yang tertuang \ndalam DPA Tahun Anggaran 2023 Badan \nPerencanaan Pembangunan, Penelitian dan \nPengembangan Daerah Provinsi Jawa Tengah.",
+      "tahun_pembuatan": "2023",
+      "jangka_waktu": "2 Tahun",
+      "format_tersedia": "Softcopy \n& \nHardcopy",
+      "pejabat_penguasa": "Sekretaris",
+      "penanggung_jawab": "Kasubbag \nProgram \nInternal",
+      "media_url": "https://bappeda.jatengprov.go.id/anggaran/rencana-kerja-operasional-rko/",
+      "urutan": 8
+    },
+    {
+      "klasifikasi": "berkala",
+      "kode": "f",
+      "kelompok": "Ringkasan Program dan Kegiatan Bappeda",
+      "judul": "Kerangka\nAcuan\nKerja (KAK)",
+      "ringkasan": "Dokumen perencanaan sebagal panduan kerja untuk\nmelaksanakan setiap program/kegiatan yang telah\ndirencanakan. KAK memuat latar belakang, maksud\ndan tujuan, sasaran, keluaran, hasil, kriteria, waktu\ndan tempat pelaksanaan, anggaran, dan jadwal\npelaksanaan.",
+      "tahun_pembuatan": "2023",
+      "jangka_waktu": "2 Tahun",
+      "format_tersedia": "Softcopy \n& \nHardcopy",
+      "pejabat_penguasa": "Sekretaris",
+      "penanggung_jawab": "Kasubbag \nProgram \nInternal",
+      "media_url": "https://bappeda.jatengprov.go.id/anggaran/rencana-kerja-operasional-rko/",
+      "urutan": 9
+    },
+    {
+      "klasifikasi": "berkala",
+      "kode": "a",
+      "kelompok": "Agenda Penting Bappeda",
+      "judul": "Penyusunan \nRKPD 2023",
+      "ringkasan": "Penyusunan Rencana Pembangunan Jangka\nMenengah Daerah (RPJMD) yang memuat rancangan\nkerangka ekonomi daerah, prioritas pembangunan\ndaerah serta rencana kerja dan pendanaan untuk\njangka waktu 1(satu) tahun mengacu pada Rencana\nKerja Pemerintah (RKP) dan program strategls\nnaslonal Pemerintah. RKPD Provins! Jawa Tengah",
+      "tahun_pembuatan": "2023",
+      "jangka_waktu": "5 tahun",
+      "format_tersedia": "Softcopy\n& \nHardcopy",
+      "pejabat_penguasa": "Sekretaris",
+      "penanggung_jawab": "Kasubbag\nProgram",
+      "media_url": "https://bappeda.jatengprov.go.id/dokumen-publik/dokumen-perencanaan/rencana-kerja-pemerintah-daerah-provinsi-jawa-tengah/",
+      "urutan": 10
+    },
+    {
+      "klasifikasi": "berkala",
+      "kode": "b",
+      "kelompok": "Agenda Penting Bappeda",
+      "judul": "Rencana\npelaksanaan\nDlklat dan\nAgenda \npenting \nlalnnya",
+      "ringkasan": "Memuat lnformasi daftar pegawal yang menglkuti\nkursus / seminar / diklat, keglatan yang dllkuti, lama\nwaktu pelaksanaan, serta lnformasl mengenal\nagenda pimpinan Bappeda Provinsi Jawa Tengah\nsetiap bulan.",
+      "tahun_pembuatan": "2023",
+      "jangka_waktu": "2 tahun",
+      "format_tersedia": "Softcopy\n& \nHardcopy",
+      "pejabat_penguasa": "Sekretaris",
+      "penanggung_jawab": "Umum dan \nKepegawalan",
+      "media_url": "https://bappeda.jatengprov.go.id/agenda-pimpinan/",
+      "urutan": 11
+    },
+    {
+      "klasifikasi": "berkala",
+      "kode": "c",
+      "kelompok": "Agenda Penting Bappeda",
+      "judul": "Surat Edaran\nGubemur\narah\nKebljakan\nRKPDTahun\n2022",
+      "ringkasan": "Arah kebijakan dan priorltas pembangunan serta \npedoman RKPD musrenbang RKPD tahun 2021, RKPD\nTahun 2022 disusun dengan mempedomanl:\n- Undang-Undang Nomor 25 Tahun 2004 tentang\nSlstem Perencanaan Pembangunan Nasional;\n- Undang - Undang Nomor 9 Tahun 2015 tentang\nperubahan kedua atas UU No 23 Tahun 2014 tentang\nPemerlntah Daerah;\n- peraturan pemerlntah Nomr.lr 2 Tahun 2018\ntentang Standar Pelayanan Minimal;\n- peraturan pemerintah Nomor 12 Tahun 2019\ntentang Pengelolaan\nKeuangan Daerah;\n- peraturan presiden Nomor 59 tahun 2017 tentang\nPelaksanaan Pencapaian Tujuan Pembangunan\nBerkelanjutan;\n-PeraturanPresiclenlrlomorTgTahurr2-\n0lgtentangPercepatan\npembangunan Ekonomi Kawasan Kendal - Semarang\n- Salatiga Demak - Grobogan, Kawasan Purworejo ­ \nwonosobo - Magelang - Temanggung, Dan Kawasan\nBrebes Tegal - Pemalang;\n- peraturan presiden Nomor 109 Tahun 2020 tentang\nPerubahan Ketlga Atas peraturan preslden Nomor 3\nTahun 2016 tentang Percepatan Pelaksanaan Proyek\nStrategis nasional;\n- peraturan Menter! Dalam Negeri Nomor 86 Tahun\n20t7 tentang Tata Cara perencanaan, Pengendalian\ndan Evaluasi Pembangunan Daerah;Tata cara\nEvaluasi Rancangan Peraturan Daerah tentang\nRencana Pembangunan Jangka Panjang Daerah dan\nRencana Jangka Menengah Daerah serta Tata Cara\nPerubahan Rencana Pembangunan Jangka Panjang\nDaerah, Rencana Pembangunan Jangka Menengah\nDaerah dan Rencana Kerja Pemerintah Daerah;\n- peraturan Menterl Dalam Negerl Nomor 90 Tahun \n2019 tentang \nKlasifikasi, Kodefikasi, dan \nNomenklatur Perencanaan Pembangunan dan\nKeuangan Daerah yang dlmutakhlrkan melalul\nKepmendagri Nomor 050-3708 tentang Hasil\nVerifikasi dan Valldasi Pemutakhiran Klasifikasi,\nKodefikasi, dan Nomenklatur Perencanaan\nPembangunan dan Keuangan Daerah;\n- Dokumen perencanaan pembangunan sektoral di\ntingkat nasional dan daerah dlantaranya agenda\npembangunan Sustainable Development Goals\n(SDG,s/TpB), Rencana Aksl Pangan dan Gizi, \nRencana Aksi Penurunan Emisl Gas Rumah Kaea,\nRoad Map Reformasi Birokrasi Jawa Tengah dan\nStrategl Penanggulangan Kemlsklnan Daerah (SPKD)\nProvins! Jawa Tengah; serta rencana tata ruang dan\nwilayah",
+      "tahun_pembuatan": "2023",
+      "jangka_waktu": "5 Tahun",
+      "format_tersedia": "Softcopy\n& \nHardcopy",
+      "pejabat_penguasa": "Kabld",
+      "penanggung_jawab": "Kabid \nP2MP",
+      "media_url": "https://bappeda.jatengprov.go.id/dokumen-publik/dokumen-perencanaan/rencana-kerja-pemerintah-daerah-provinsi-jawa-tengah/",
+      "urutan": 12
+    },
+    {
+      "klasifikasi": "berkala",
+      "kode": "a",
+      "kelompok": "Hasil pelaksanaan program dan kegiatan Bappeda",
+      "judul": "Ringkasan \nInformasi\nKinerja",
+      "ringkasan": "Ringkasan informasi kinerja di setiap sekretariat dan \nbidang-bidang Badan Perencanaan Pembangunan, \nPenelitian dan Pengembangan Daerah Provinsi Jawa\nTengah.",
+      "tahun_pembuatan": "2023",
+      "jangka_waktu": "5 tahun",
+      "format_tersedia": "Softcopy \n& \nHardcopy",
+      "pejabat_penguasa": "Sekretaris",
+      "penanggung_jawab": "Kasubbag \nProgram \nInternal",
+      "media_url": "https://bappeda.jatengprov.go.id/dokumen-publik/dokumen-perencanaan/dokumen-perencanaan-renstra/",
+      "urutan": 13
+    },
+    {
+      "klasifikasi": "berkala",
+      "kode": "b",
+      "kelompok": "Hasil pelaksanaan program dan kegiatan Bappeda",
+      "judul": "Laporan\nAkuntabilitas \nKinerja \nInstansi \nPemerintah \n(LAKIP)",
+      "ringkasan": "Dokumen pertanggungjawaban pelaksanaan tugas \ndan fungsi Bappeda Provinsi Jawa Tengah selama \nkurun waktu 1 (satu) tahun anggaran dalam \nmencapai tujuan/sasaran strategis instansi.",
+      "tahun_pembuatan": "2023",
+      "jangka_waktu": "5 tahun",
+      "format_tersedia": "Softcopy \n& \nHardcopy",
+      "pejabat_penguasa": "Sekretaris",
+      "penanggung_jawab": "Kasubbag \nProgram \nInternal",
+      "media_url": "https://bappeda.jatengprov.go.id/dokumen-publik/publikasi/",
+      "urutan": 14
+    },
+    {
+      "klasifikasi": "berkala",
+      "kode": "c",
+      "kelompok": "Hasil pelaksanaan program dan kegiatan Bappeda",
+      "judul": "Laporan\nPelayanan \nInformasi \nPublik",
+      "ringkasan": "Rekap data tentang pemohon informasi publik di \nBadan Perencanaan Pembangunan, Penelitian dan \nPengembangan Daerah Provinsi Jawa Tengah.",
+      "tahun_pembuatan": "2023",
+      "jangka_waktu": "5 tahun",
+      "format_tersedia": "Softcopy \n& \nHardcopy",
+      "pejabat_penguasa": "Sekretaris",
+      "penanggung_jawab": "Sekretaris \nselaku PPID",
+      "media_url": "https://bappeda.jatengprov.go.id/dokumen-publik/publikasi/",
+      "urutan": 15
+    },
+    {
+      "klasifikasi": "berkala",
+      "kode": "a",
+      "kelompok": "Pengumuman pengadaan barang dan jasa",
+      "judul": "Rencana\npengadaan\nbarang dan\nJasa 2023",
+      "ringkasan": "Dokumen yang berisi\nrencana keglatan dan anggaran \nPengadaan Barang/Jasa yang akan dibiayai oleh \nAPBD/ APBN Kerja Perangkat Daerah",
+      "tahun_pembuatan": "2023",
+      "jangka_waktu": "2 tahun",
+      "format_tersedia": "Softcopy \n& \nHardcopy",
+      "pejabat_penguasa": "Pejabat\nPengelola \nPengadaan \nbarang dan Jasa",
+      "penanggung_jawab": "Kasubbag \nUmum dan \nKepegawalan",
+      "media_url": "https://bappeda.jatengprov.go.id/anggaran/laporan-pengadaan/",
+      "urutan": 16
+    },
+    {
+      "klasifikasi": "berkala",
+      "kode": "b",
+      "kelompok": "Pengumuman pengadaan barang dan jasa",
+      "judul": "Penyedia \nPelaksana \npekerjaan\n2023",
+      "ringkasan": "Sistem Informasi Rencana Umum Pengadaan Lokal",
+      "tahun_pembuatan": "2023",
+      "jangka_waktu": "2 tahun",
+      "format_tersedia": "Web \nsirup \nLKPP",
+      "pejabat_penguasa": "Pejabat \nPengelola \nPengadaan \nbarang dan Jasa",
+      "penanggung_jawab": "Kasubbag \nUmum dan \nKepegawaian",
+      "media_url": "https://bappeda.jatengprov.go.id/anggaran/laporan-pengadaan/",
+      "urutan": 17
+    },
+    {
+      "klasifikasi": "setiap-saat",
+      "kode": "1",
+      "kelompok": null,
+      "judul": "2",
+      "ringkasan": "3",
+      "tahun_pembuatan": "4",
+      "jangka_waktu": "5",
+      "format_tersedia": "6",
+      "pejabat_penguasa": "7",
+      "penanggung_jawab": "8",
+      "media_url": null,
+      "urutan": 1
+    },
+    {
+      "klasifikasi": "setiap-saat",
+      "kode": "1",
+      "kelompok": null,
+      "judul": "Rencana\nPembangunan Jangka Panjang Daerah (RPJPD) Provinsi Jawa\nTengah 2005-2025",
+      "ringkasan": "dokumen perencanaan pembangunan daerah untuk periode\n 20 (dua puluh) tahun yang digunakan sebagai acuan dalam penyusunan Rencana\n Pembangunan Jangka Menengah Daerah (RPJMD) untuk setiap jangka waktu 5 (lima)\n tahun",
+      "tahun_pembuatan": "2005",
+      "jangka_waktu": "28 tahun",
+      "format_tersedia": "Softcopy & Hardcopy",
+      "pejabat_penguasa": "Kabid\n Penyusunan Program,\n Monitoring Dan Evaluasi Pembangunan",
+      "penanggung_jawab": "Kasubbid\n Penyusunan Program Dan\n Pembangunan",
+      "media_url": "https://bappeda.jatengprov.go.id/dokumen-publik/dokumen-perencanaan/rencana-pembangunan-jangka-panjang-daerah-rpjpd/",
+      "urutan": 2
+    },
+    {
+      "klasifikasi": "setiap-saat",
+      "kode": "2",
+      "kelompok": null,
+      "judul": "Rencana Pembangunan\n Jangka Menengah\n Daerah (RPJMD)\n Provinsi Jawa\n Tengah 2018-2023",
+      "ringkasan": "dokumen perencanaan\n pembangunan Jawa Tengah untuk periode 5 tahun (2018-2023) yang menjadi\n pedoman penyusunan rencana pembangunan tahunan (RKPD). Dokumen RPJMD antara\n lain memuat :\n A.Visi, Misi,\n tujuan dan sasaran pembangunan\n B.Strategi dan\n Arah Kebijakan Pembangunan\n C.Rencana program\n pembangunan daerah\n D.Indikator\n kinerja pembangunan.",
+      "tahun_pembuatan": "2018",
+      "jangka_waktu": "5\n tahun",
+      "format_tersedia": "Softcopy & Hardcopy",
+      "pejabat_penguasa": "Kabid\n Penyusunan\n Program, Monitoring Dan Evaluasi Pembangunan",
+      "penanggung_jawab": "Kasubbid\n Penyusunan Program Dan\n Pembangunan",
+      "media_url": "https://bappeda.jatengprov.go.id/rencana-pembangunan-jangka-menengah-daerah-rpjmd/",
+      "urutan": 3
+    },
+    {
+      "klasifikasi": "setiap-saat",
+      "kode": "3",
+      "kelompok": null,
+      "judul": "Rencana Kerja\nPemerintah Daerah\n(RKPD) Provinsi\nJawa Tengah 2023",
+      "ringkasan": "Dokumen perencanaan Pembangunan Tahunan yang disusun\n berpedoman pada RPJMD 2018-2023. RKPD antara lain memuat :\n Evaluasi pelaksanaan Pembangunan,\n Prioritas, target sasaran, rencana Program kegiatan, indikator kinerja dan\n rencana kerangka pendanaan.",
+      "tahun_pembuatan": "2023",
+      "jangka_waktu": "5\n tahun",
+      "format_tersedia": "Softcopy & Hardcopy",
+      "pejabat_penguasa": "Kabid\n Penyusunan\n Program, Monitoring Dan Evaluasi Pembangunan",
+      "penanggung_jawab": "Kasubbid\n Penyusunan Program Dan\n Pembangunan",
+      "media_url": "https://bappeda.jatengprov.go.id/dokumen-publik/dokumen-perencanaan/rencana-kerja-pemerintah-daerah-provinsi-jawa-tengah/",
+      "urutan": 4
+    },
+    {
+      "klasifikasi": "setiap-saat",
+      "kode": "4",
+      "kelompok": null,
+      "judul": "Rencana Kerja\nPemerintah Daerah\n(RKPD) Perubahan\nProvinsi Jawa\nTengah 2023",
+      "ringkasan": "Dokumen perencanaan\n tahunan yang disusun dengan berpedoman pada RPJMD Tahun 2018-2023 RKPD antara\n lain memuat hasil evaluasi pencapaian indikator pembangunan, kerangka makro\n pendanaan, isu strategis dan prioritas pembangunan Tahun 2019. rencana\n program dan kegiatan serta target sasaran pembangunan yang akan dicapai Tahun\n 2019",
+      "tahun_pembuatan": "2023",
+      "jangka_waktu": "5 tahun",
+      "format_tersedia": "Softcopy\n & Hardcopy",
+      "pejabat_penguasa": "Kabid\n Penyusunan Program, Monitoring Dan\n Evaluasi Pembangunan",
+      "penanggung_jawab": "Kasubbid\n Penyusunan Program Dan\n Pembangunan",
+      "media_url": "http://bappeda.jatengprov.go.id/dokumen-publik/dokumen-perencanaan/",
+      "urutan": 5
+    },
+    {
+      "klasifikasi": "setiap-saat",
+      "kode": "5",
+      "kelompok": null,
+      "judul": "Rencana Aksi Daerah (RAD) TPB/SDGs Provinsi Jawa Tengah 2019-2023",
+      "ringkasan": "Merupakan komitmen global untuk mengupayakan pencapaian 17\n tujuan yang melibatkan 4 platform (Pemerintah, Non Pemerintah, Akademisi,\n Filantropi, Pelaku Usaha, dan Media Masa). Dari 17 tujuan global, Provinsi\n Jawa Tengah menetapkan 96 target dan 264 indikator sebagai acuan pencapaian\n daerah.",
+      "tahun_pembuatan": "2022",
+      "jangka_waktu": "5\n tahun",
+      "format_tersedia": "Softcopy & Hardcopy",
+      "pejabat_penguasa": "Kabid\n Pemsosbud",
+      "penanggung_jawab": "Kasubbid\n Pendidikan,\n Mental\n dan\n Spiritual",
+      "media_url": "https://bappeda.jatengprov.go.id/dokumen-publik/dokumen-perencanaan/rencana-aksi-daerah/",
+      "urutan": 6
+    },
+    {
+      "klasifikasi": "setiap-saat",
+      "kode": "6",
+      "kelompok": null,
+      "judul": "Rencana Aksi\nDaerah\nPengurangan Gas\nEmisi Rumah Kaca\nProvinsi Jawa\nTengah 2010-2020 update EBT rendah karbon",
+      "ringkasan": "a) Mengetahui BAU emisi di Jawa Tengah\n dengan tahun dasar 2010 di sektor pertanian, limbah dan energy dan memprediksi sampai 2030\n b) Membuat rencana aksi penurunan\n emisi  tahun 2030",
+      "tahun_pembuatan": "2010",
+      "jangka_waktu": "10\n tahun",
+      "format_tersedia": "Softcopy & Hardcopy",
+      "pejabat_penguasa": "Kabid\n Infrastruktur dan\n Pengembangan\n Wilayah",
+      "penanggung_jawab": "Kasubbid\n Sumber\n Daya\n Alam\n dan  LH",
+      "media_url": "https://bappeda.jatengprov.go.id/dokumen-publik/dokumen-perencanaan/rencana-aksi-daerah/",
+      "urutan": 7
+    },
+    {
+      "klasifikasi": "setiap-saat",
+      "kode": "7",
+      "kelompok": null,
+      "judul": "Rencana Aksi\nDaerah Pangan dan\nGizi Provinsi Jawa\nTengah 2019-2023",
+      "ringkasan": "dokumen perencanaan pembangunan Jawa Tengah untuk periode 5\n tahun yang bertujuan untuk : \n a)  Mengintegrasikan dan menyelaraskan\n perencanaan pangan dan gizi, melalui peningkatan pemahaman, peran dan\n komitmen pemangku kepentingan.\n b) Memberikan panduan, arahan serta\n acuan bagi institusi pemerintah termasuk kabupaten/kota, lembaga/organisasi\n masyarakat dan swasta dalam menyusun rencana pembangunan pangan dan gizi\n dengan pendekatan multisektor.",
+      "tahun_pembuatan": "2019",
+      "jangka_waktu": "5\n tahun",
+      "format_tersedia": "Softcopy & Hardcopy",
+      "pejabat_penguasa": "Kabid\n Perekonomian",
+      "penanggung_jawab": "Kasubbid Pertanian dan Kelautan",
+      "media_url": "https://bappeda.jatengprov.go.id/dokumen-publik/dokumen-perencanaan/rencana-aksi-daerah/",
+      "urutan": 8
+    },
+    {
+      "klasifikasi": "setiap-saat",
+      "kode": "8",
+      "kelompok": null,
+      "judul": "Rencana Strategis\n(Renstra) Bappeda\nProvinsi Jawa\nTengah Tahun\n2018-2023",
+      "ringkasan": "Dokumen Perencanaan yang berorientasi pada hasil yang ingin dicapai\n dalam kurun waktu 1-5 tahun sehubungan dengan tugas dan fungsi SKPD serta\n disuse dengan memperhitungkan perkembangan lingkungan strategis",
+      "tahun_pembuatan": "2018",
+      "jangka_waktu": "5\n tahun",
+      "format_tersedia": "Softcopy & Hardcopy",
+      "pejabat_penguasa": "Sekretaris",
+      "penanggung_jawab": "Kasubbag Program",
+      "media_url": "https://bappeda.jatengprov.go.id/dokumen-publik/dokumen-perencanaan/dokumen-perencanaan-renstra/",
+      "urutan": 9
+    },
+    {
+      "klasifikasi": "setiap-saat",
+      "kode": "9",
+      "kelompok": null,
+      "judul": "Rencana Kerja\nTahunan Bappeda\nProvinsi Jawa\nTengah Tahun\n2023",
+      "ringkasan": "Dokumen untuk mendorong terciptanya\n akuntabilitas kinerja instansi pemerintah",
+      "tahun_pembuatan": "2023",
+      "jangka_waktu": "2\n tahun",
+      "format_tersedia": "Softcopy & Hardcopy",
+      "pejabat_penguasa": "Sekretaris",
+      "penanggung_jawab": "Kasubbag Program",
+      "media_url": "https://bappeda.jatengprov.go.id/dokumen-publik/dokumen-perencanaan/dokumen-rencana-renja/",
+      "urutan": 10
+    },
+    {
+      "klasifikasi": "setiap-saat",
+      "kode": "10",
+      "kelompok": null,
+      "judul": "Daftar Aset dan Inventarisasi",
+      "ringkasan": "Memuat informasi daftar Aset yang\n dimiliki Bappeda Provinsi Jawa Tengah selama 1 Tahun",
+      "tahun_pembuatan": "2023",
+      "jangka_waktu": "2\n tahun",
+      "format_tersedia": "Softcopy",
+      "pejabat_penguasa": "Sekretaris",
+      "penanggung_jawab": "Kasubbag Umum dan\n Kepegawaian",
+      "media_url": "http://bappeda.jatengprov.go.id/anggaran/daftar-aset-dan-inventarisasi/",
+      "urutan": 11
+    },
+    {
+      "klasifikasi": "setiap-saat",
+      "kode": "11",
+      "kelompok": null,
+      "judul": "Rencana Induk \nKelltbangan \nProvinsi Jawa\nTengah Tahun \n2018-2023",
+      "ringkasan": "Rencana Induk Kelitbangan (RIK)\nmerupakan dokumen arah kebijakan\nkelitbangan yang memuat strategi\npentahapan dan rincian indikasi program di \nbidang kelitbangan \nyang akan dilaksanakan dalam kurun\nwaktu 5 tahun. Dokumen RIK dibuat untuk\nmemberikan masukan dalam penyusunan \ndokumen perencanaan sehingga mampu \nmengakomodir kebutuhan program\nkelitbangan \ndalam \nmendukung \npembangunan Jawa Tengah.\nRIK juga berfungsi sebagai panduan dalam\nmelaksanakan kegiatan kelitbangan di\nJawa Tengah bagi institusi pemerintah,\nakademisi, swasta, masyarakat dan pelaku lain dalam rangka mendukung pencapaian\npembanqunan daerah.",
+      "tahun_pembuatan": "2018",
+      "jangka_waktu": "5 tahun",
+      "format_tersedia": "Softcopy",
+      "pejabat_penguasa": "Kabid Risbang",
+      "penanggung_jawab": "Kasubbid Rlsbang \nIPW",
+      "media_url": "https://bappeda.jatengprov.go.id/rencana-induk-kelitbangan-provinsi-jawa-tengah-tahun-2018-2023/",
+      "urutan": 12
+    },
+    {
+      "klasifikasi": "setiap-saat",
+      "kode": "12",
+      "kelompok": null,
+      "judul": "Roadmap Sistem\nInovasi Daerah \nProvinsi Jawa \nTengah",
+      "ringkasan": "Roadmap Sistem Inovasi Daerah adalah\ndokumen arah kebijakan dan strategi\ninovasi daerah yang memuat strategi\npentahapan dan \nrincran \nindikasi \nprogram/kegiatan di bidang inovasi daerah\nyang dilaksanakan jangka menengah \ndalam kurun waktu 5 tahun.\nRoadmap Sistem Inovasi Daerah ditujukan \nsebagai panduan \nbagi pemangku \nkepentingan dalam penguatan inovasi di\nJawa Tengah dan juga berfungsi untuk\nmendorong/menciptakan iklim inovasi\nsesuai dengan potensi, masalah dan\nkebutuhan daerah.",
+      "tahun_pembuatan": "2018",
+      "jangka_waktu": "5 tahun",
+      "format_tersedia": "Softcopy",
+      "pejabat_penguasa": "Kabid Risbang",
+      "penanggung_jawab": "Kasubbid Risbang\nPemsosbud, \nKasubbid Risbang \nPerekonomian",
+      "media_url": "https://bappeda.jatengprov.go.id/roadmap-penyelenggaraan-inovasi-daerah-provinsijawa-tengah-tahun-2018-2023/",
+      "urutan": 13
+    },
+    {
+      "klasifikasi": "serta-merta",
+      "kode": "1",
+      "kelompok": null,
+      "judul": "Prosedur keadaan \ndarurat",
+      "ringkasan": "Video keadaan kebakaran atau gempa di \ngedung BAPPEDA Provinsi Jateng sesuai\nStandar Operasional Prosedur\npenanggulangan bencana",
+      "tahun_pembuatan": "2022",
+      "jangka_waktu": "5 tahun",
+      "format_tersedia": "Softcopy & \nHardcopy",
+      "pejabat_penguasa": "Sekretaris",
+      "penanggung_jawab": "Kasubbag \nKepegawaian \nUmum dan",
+      "media_url": "https://bappeda.jatengprov.go.id/safety-building-sop-keadaan-darurat/",
+      "urutan": 1
+    }
+  ],
+  "articles": [
+    {
+      "kategori": "berita",
+      "judul": "UJI KONSEKUENSI INFORMASI PUBLIK TAHUN 2018",
+      "slug": "uji-konsekuensi-tahun-2018",
+      "ringkasan": "Era keterbukaan dan transparansi informasi membuat kita harus segera membenahi dan memperbaiki kinerja dalam memberikan pelayanan informasi. Oleh sebab itu, PPID yang bertanggung jawab terhadap pelaksanaan pengelolaan da...",
+      "konten": "Era keterbukaan dan transparansi informasi membuat kita harus segera membenahi dan memperbaiki kinerja dalam memberikan pelayanan informasi. Oleh sebab itu, PPID yang bertanggung jawab terhadap pelaksanaan pengelolaan dan pelayanan informasi dari pihak internal maupun eksternal harus bekerja lebih optimal. Tidak hanya mengandalkan petugas PPID Pembantu saja, akan tetapi hendaknya dapat duduk bersama dengan para    pejabat dilingkup Bappeda Prov. Jateng dalam pelaksanaan pengelolaan informasi publik.\n\r\n Untuk menjawab tantangan dan perkembangan tersebut diatas, diperlukan transparansi yang saat ini sudah menjadi kebutuhan publik. Dengan adanya  transparansi,   secara   bertahap  akan menguatkan Integritas dan Profesionalisme.\n\r\n Tantangan keterbukaan informasi publik saat ini terkait dengan informasi yang dikecualikan dan kesiapan kita memuat informasi publik yang sudah ditetapkan menjadi Daftar Informasi Publik yang bisa di akses di  website Bappeda Prov. Jateng yang terus dilakukan dan diupdate setiap tahun sesuai perkembangan terkini.\n\r\n Terkait dengan uji konsekuensi informasi dikecualikan harus jelas pertimbangan – pertimbangan    mengecualikan  informasi. Pertimbangan-pertimbangan tersebut  meliputi antara lain dasar hukum, akibat yang timbul jika membuka/memberikan informasi sesuai yang diatur dalam UU No. 14 Tahun 2008 maupun Perki . Nomor 1 Tahun 2017 tentang Pengklasifikasian Informasi Publik. dilaksanakan pada tanggal 8 (delapan) Mei 2018 di ruang rapat Lt II dihadiri oleh struktural dan staf anggota PPID Pembantu Bappeda Prov. Jateng.",
+      "published_at": "2019-04-26 01:52:20"
+    },
+    {
+      "kategori": "berita",
+      "judul": "JATENG RAIH PENGHARGAAN TOP 10 PELAYANAN PUBLIK",
+      "slug": "jateng-raih-penghargaan-top-10-pengelolaan-pengaduan-pelayanan-publik",
+      "ringkasan": "JAKARTA  - Semakin terbukanya Pemerintah Provinsi Jawa Tengah di era kepemimpinan Gubernur Ganjar Pranowo terhadap pengaduan masyarakat, menuai apresiasi dari Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birok...",
+      "konten": "JAKARTA  - Semakin terbukanya Pemerintah Provinsi Jawa Tengah di era kepemimpinan Gubernur Ganjar Pranowo terhadap pengaduan masyarakat, menuai apresiasi dari Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (PAN-RB). Provinsi ini terpilih menjadi Top 10 Pengelolaan Pengaduan Masyarakat.\n\r\n Piala Anggakara Birawa diserahkan Menteri PAN-RB RI Syafruddin kepada Gubernur Jawa Tengah Ganjar Pranowo yang diwakili Kepala Dinas Komunikasi dan Informatika Jawa Tengah Dadang Somantri saat penutupan Pameran Internasional Public Service di Jakarta Convention Center (JCC), Kamis (8/11).\n\r\n Deputi Bidang Pelayanan Publik Kemen PAN-RB Diah Natalisa mengatakan, Anggakara Birawa berarti pahlawan yang berani melapor. Piala Anggakara Birawa menggambarkan para pelapor dan pengelola pengaduan merupakan pahlawan bagi pelayanan publik.\n\r\n Ditambahkan, ada 21 indikator penilaian penghargaan tersebut. Salah satunya, komitmen pimpinan yang dinilai sangat penting. “Dan Jawa Tengah memiliki pimpinan yang berkomitmen membuka luas komunikasi dengan masyarakat, termasuk membuka layanan pengaduan,” ujarnya.\n\r\n Diah berharap, laporan yang masuk jangan dijadikan sesuatu yang tabu. Lebih dari itu justru dapat sebagai masukan atau feedback bagi jajaran pemerintahan maupun lembaga publik, untuk memberikan pelayanan lebih baik kepada masyarakat.\n\r\n “Dengan masuknya aspirasi masyarakat maka akan menjadi ruang bagi kami untuk dapat mengetahui mana yang kita kurang, dan yang lebih penting lagi bagaimana tindak lanjut supaya pelayanan bisa lebih baik,” bebernya.\n\r\n Menteri PAN RB Syafruddin mengapresiasi para peraih penghargaan Top 10 Pengelolaan Pengaduan Masyarakat. Menurutnya, prestasi tersebut merupakan hasil kerja keras bersama. Dia berpesan agar penghargaan tak membuat peraihnya berpuas diri. Perjuangan untuk perbaikan harus tetap dilanjutkan.\n\r\n “Kolaborasi aparatur negara dan masyarakat sangat penting untuk menciptakan birokrasi yang enterpreneur, birokrat yang cepat dan adaptif terhadap perkembangan zaman, serta terus menerus berinovasi untuk melayani, tanpa menggerus kearifan lokal, budaya dan integritas bangsa, serta kepercayaan masyarakat sebagai pengguna utama layanan itu,” tegas Syafruddin.\n\r\n Ditambahkan, pelayanan publik merupakan siklus yang dinamis, selalu berubah mengikuti tumbuhnya peradaban dan tren kebutuhan masyarakat. Pelayanan publik juga tidak akan tertutup oleh batas-batas negara. Untuk itu dia meminta kepada seluruh lembaga publik agar tidak berhenti berinovasi. Sebab inobasi menjadi kunci untuk mendorong keterbukaan dan pengetahuan baru, membuka platform kultur dan egosektoral instansi menuju dynamic government.\n\r\n “Mari kita berkaca sejauh mana kekayanan publik kita dapat bersaing bahkan disejajarkan dengan praktik pelayanan terbaik di berbagai belahan dunia. Dengan demikian kita tahu segala kekurangan dan cara untuk mendapati kesempurnaan. Sudah saatnya Indonesia berangkat untuk melayani, dan kini waktunya generasi yang berpacu untuk negeri,” katanya.\n\r\n Sementara itu, Kepala Diskominfo Jateng Dadang Somantri menyampaikan terima kasih kepada gubernur, wakil gubernur, sekretaris daerah dan seluruh jajaran SKPD Provinsi Jawa Tengah, yang telah bekerja keras memberikan pelayanan terbaik bagi warga. Khususnya dalam layanan pengaduan masyarakat. “Saya hanya mewakili bapak gubernur menerima penghargaan ini,” ujar Dadang.\n\r\n Menurutnya, sekarang ini layanan pengaduan yang masuk melalui Pemprov Jateng sudah dijawab dan direspons dalam waktu tak lebih dari dua jam. Hal itu dinilai baik sehingga membawa provinsi ini menduduki 10 terbaik dalam pelayanan pengaduan. Penghargaan yang dicapai tersebut menjadi tantangan agar Jawa Tengah lebih baik dalam melayani masyarakat, lebih cepat merespons pertanyaan atau keperluan warga.( bay )",
+      "published_at": "2019-04-26 02:32:39"
+    },
+    {
+      "kategori": "regulasi",
+      "judul": "SOP Penyusunan DIP",
+      "slug": "sop-penyusunan-dip",
+      "ringkasan": "Maaf, dokumen ini belum tersedia",
+      "konten": "Maaf, dokumen ini belum tersedia",
+      "published_at": "2019-05-01 23:05:05"
+    },
+    {
+      "kategori": "regulasi",
+      "judul": "SOP Pelayanan Permohonan Informasi",
+      "slug": "sop-pelayanan-permohonan-informasi",
+      "ringkasan": "Maaf, dokumen ini belum tersedia.",
+      "konten": "Maaf, dokumen ini belum tersedia.",
+      "published_at": "2019-05-01 23:05:56"
+    },
+    {
+      "kategori": "regulasi",
+      "judul": "SOP Pengecualian Informasi Secara Aktif",
+      "slug": "sop-pengecualian-informasi-secara-aktif",
+      "ringkasan": "Maaf, dokumen ini belum tersedia.",
+      "konten": "Maaf, dokumen ini belum tersedia.",
+      "published_at": "2019-05-01 23:06:29"
+    },
+    {
+      "kategori": "regulasi",
+      "judul": "SOP Pengecualian Informasi Secara Pasif",
+      "slug": "sop-pengecualian-informasi-secara-pasif",
+      "ringkasan": "Maaf, dokumen ini belum tersedia.",
+      "konten": "Maaf, dokumen ini belum tersedia.",
+      "published_at": "2019-05-01 23:07:27"
+    },
+    {
+      "kategori": "materi",
+      "judul": "Pengecualian dan Uji Konsekuensi",
+      "slug": "pengecualian-dan-uji-konsekuensi",
+      "ringkasan": "Silahkan klik DOWNLOAD",
+      "konten": "Silahkan klik DOWNLOAD",
+      "published_at": "2019-02-20 14:24:14"
+    },
+    {
+      "kategori": "materi",
+      "judul": "Pembukaan Masa MUSRENBANG & Konsultasi Publik RKPD tahun 2020",
+      "slug": "pembukaan-masa-musrenbang-konsultasi-publik-rkpd-tahun-2020",
+      "ringkasan": "Silahkan mengunduh file -> DOWNLOAD",
+      "konten": "Silahkan mengunduh file -> DOWNLOAD",
+      "published_at": "2019-04-09 14:28:23"
+    },
+    {
+      "kategori": "materi",
+      "judul": "Klasifikasi Informasi Publik",
+      "slug": "klasifikasi-informasi-publik",
+      "ringkasan": "Klasifikasi Informasi Publik",
+      "konten": "Klasifikasi Informasi Publik",
+      "published_at": "2019-05-02 00:55:40"
+    },
+    {
+      "kategori": "berita",
+      "judul": "Prosedur dini dan evakuasi keadaan darurat kebakaran gedung",
+      "slug": "prosedur-dini-dan-evakuasi-keadaan-darurat-kebakaran-gedung",
+      "ringkasan": "PROSEDUR EVAKUASI \r\n \r\n Segera tinggalkan gedung sesuai dengan petunjuk team evakuasi tanggap darurat atau ikuti arah jalur evakuasi/arah tanda keluar, jangan kembali untuk alasan apapun.\n\r\n Turun atau berlarilah ikuti a...",
+      "konten": "PROSEDUR EVAKUASI \r\n \r\n Segera tinggalkan gedung sesuai dengan petunjuk team evakuasi tanggap darurat atau ikuti arah jalur evakuasi/arah tanda keluar, jangan kembali untuk alasan apapun.\n\r\n Turun atau berlarilah ikuti arah tanda keluar, jangan panik, saling membantu untuk memastikan evakuasi selamat.\n\r\n Wanita tidak boleh menggunakan sepatu hak tinggi dan stoking pada saat evakuasi.\n\r\n Beri bantuan terhadap orang yang cacat atau wanita sedang hamil.\n\r\n Berkumpul di daerah aman (muster point) yang telah ditentukan, tetap berkumpul sambil menunggu instruksi selanjutnya, pengawas team tanggap darurat dibantu atasan masing-masing mendata jumlah karyawan, termasuk yang hilang dan terluka lalu melaporkan kepada koordinator.\n\r\n \r\n Koordinator akan mengumumkan keadaan aman berdasarkan hasil koordinasi dengan team tanggap darurat setelah segala sesuatunya dianggap aman\n\r\n\r\n Prosedur Evakuasi Keadaan Darurat Kebakaran \r\n Perhatikan langkah-langkah Prosedur Evakuasi Keadaan Darurat Kebakaran seperti berikut ini:\n\r\n\r\n \r\n Tetap tenang dan jangan panik\n\r\n Segera menuju tangga darurat yang terdekat dengan berjalan biasa dengan cepat namun tidak berlari\n\r\n Lepaskan sepatu hak tinggi karena menyulitkan dalam langkah kaki\n\r\n Janganlah membawa barang yang lebih besar dari tas kantor/tas tangan\n\r\n Beritahu orang lain/tamu yang masih berada didalam ruangan lain untuk segera melakukan evakuasi\n\r\n Bila pandangan tertutup asap, berjalanlah dengan merayap pada tembok atau pegangan pada tangga, atur pernafasan pendek-pendek\n\r\n jangan berbalik arah karena akan bertabrakan dengan orang-orang dibelakang anda dan menghambat evakuasi\n\r\n Segeralah menuju titik kumpul yang ada di tempat tersebut untuk menunggu instruksi berikutnya\n\r\n \r\n Kita tidak pernah menginginkan musibah kebakaran terjadi, namun paling tidak jika kita memahami Prosedur Evakuasi Keadaan Darurat Kebakaran maka kita akan bisa mengambil langkah-langkah dan keputusan yang tepat sesuai prosedur jika suatu saat terjadi kebakaran di lingkungan yang kita tinggali.",
+      "published_at": "2019-05-14 14:57:58"
+    },
+    {
+      "kategori": "berita",
+      "judul": "Bidang Kelitbangan Ilmu Pengetahuan, Teknologi Dan Inovasi",
+      "slug": "bidang-kelitbangan-ilmu-pengetahuan-teknologi-dan-inovasi",
+      "ringkasan": "Berdasarkan Peraturan Gubernur Jawa Tengah Nomor 80 Tahun 2016 Organisasi dan Tata Kerja  Bidang Kelitbangan Ilmu Pengetahuan, Teknologi Dan Inovasi  Bappeda adalah:\r\n\r\n Pasal 14 \r\n \r\n Bidang Kelitbangan Ilmu Pengetahuan...",
+      "konten": "Berdasarkan Peraturan Gubernur Jawa Tengah Nomor 80 Tahun 2016 Organisasi dan Tata Kerja  Bidang Kelitbangan Ilmu Pengetahuan, Teknologi Dan Inovasi  Bappeda adalah:\r\n\r\n Pasal 14 \r\n \r\n Bidang Kelitbangan Ilmu Pengetahuan, Teknologi dan Inovasi, merupakan unsur pelaksana di Bidang Kelitbangan limu Pengetahuan, Teknologi dan Inovasi, berada dibawah dan bertanggung jawab kepada Kepala Badan.\n\r\n Bidang Kelitbangan Ilmu Pengetahuan, Teknologi Dan Inovasi dipimpin oleh Kepala Bidang.\n\r\n \r\n  Pasal 15 \r\n\r\nBidang Kelitbangan Ilmu Pengetahuan, Teknologi Dan Inovasi sebagaimana dimaksud dalam Pasal 14 ayat (1) mempunyai tugas penyusunan kebijakan teknis, pengoordinasian dan pelaksanaan tugas, pembinaan teknis, pemantauan, evaluasi, dan pelaporan pelaksanaan tugas dukungan teknis di Bidang Penelitian dan Pengkajian, Pengembangan, Perekayasaan dan Penerapan Ilmu Pengetahuan, Teknologi dan Inovasi.\r\n\r\n Pasal 16 \r\n\r\nDalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 15, Bidang Kelitbangan Ilmu Pengetahuan, Teknologi dan Inovasi, menyelenggarakan fungsi\r\n \r\n penyiapan bahan penyusunan kebijakan teknis, pengoordinasian dan pelaksanaan tugas, pembinaan teknis, pemantauan, evaluasi, dan pelaporan pelaksanaan tugas dukungan teknis di Bidang Penelitian Dan Pengkajian Ilmu Pengetahuan, Teknologi dan Inovasi;\n\r\n penyiapan bahan penyusunan kebijakan teknis, pengoordinasian dan pelaksanaan tugas, pembinaan teknis, pemantauan, evaluasi, dan pelaporan pelaksanaan tugas dukungan teknis di Bidang Pengembangan Ilmu Pengetahuan, Teknologi dan Inovasi;\n\r\n penyiapan bahan penyusunan kebijakan teknis, pengoordinasian dan pelaksanaan tugas, pembinaan teknis, pemantauan, evaluasi, dan pelaporan pelaksanaan tugas dukungan teknis di Bidang Penerapan Dan Perekayasaan Ilmu Pengetahuan, Teknologi dan Inovasi.\n\r\n \r\n Pasal 17 \r\n \r\n Bidang Kelitbangan ilmu pengetahuan, teknologi dan inovasi, terdiri atas:\n\r\n \r\n \r\n Subbidang Penelitian Dan Pengkajian Ilmu Pengetahuan, Teknologi Dan Inovasi;\n\r\n Subbidang Pengembangan Ilmu Pengetahuan, Teknologi Dan Inovasi; dan\n\r\n Subbidang Penerapan Dan Perekayasaan Ilmu Pengetahuan, Teknologi Dan Inovasi.\n\r\n \r\n \r\n Subbidang-Subbidang sebagaimana dimaksud pada ayat (1), masing­masing dipimpin oleh seorang Kepala Subbidang yang berada dibawah dan bertanggung jawab kepada Kepala Bidang Kelitbangan Ilmu Pengetahuan, Teknologi dan Inovasi.\n\r\n \r\n Pasal 18 \r\n \r\n Subbidang Penelitian dan Pengkajian Ilmu Pengetahuan, Teknologi Dan Inovasi, sebagaimana dimaksud dalam Pasal 17 ayat (1) huruf a mempunyai tugas, melakukan penyiapan bahan perumusan kebijakan, koordinasi dan pelaksanaan kebijakan, evaluasi dan pelaporan di Bidang Penelitian dan Pengkajian Ilmu Pengetahuan, Teknologi dan Inovasi.\n\r\n Tugas sebagaimana dimaksud pada ayat (1) meliputi:\n\r\n menyiapkan bahan perumusan kebijakan teknis di Bidang Penelitian dan Pengkajian Ilmu Pengetahuan, Teknologi dan Inovasi;\n\r\n menyiapkan bahan penelitian dan pengkajian kebijakan urusan pemerintah Daerah;\n\r\n menyiapkan bahan dan melakukan evaluasi dan pelaporan di Bidang Penelitian dan Pengkajian Ilmu Pengetahuan, Teknologi dan Inovasi; dan melakukan tugas kedinasan lain yang diberikan oleh pimpinan.\n\r\n \r\n Pasal 19 \r\n \r\n Subbidang Pengembangan Ilmu Pengetahuan, Teknologi dan Inovasi, sebagaimana dimaksud daJam Pasal 17 ayat (1) huruf b mempunyai tugas, penyiapan bahan penyusunan kebijakan telmis, pengoordinasian dan pelaksanaan tugas, pembinaan teknis, pemantauan, evaluasi, dan pelaporan pelaksanaan tugas dukungan teknis di bidang pengembangan ilmu pengetahuan, teknologi dan inovasi.\n\r\n Tugas sebagaimana dimaksud pada ayat (1) meliputi:\n\r\n `menyiapkan bahan perumusan kebijakan teknis di Bidang Pengembangan Ilmu Pengetahuan, Teknologi dan Inovasi;\n\r\n menyiapkan bahan pengembangan sistem inovasi daerah dan pengoordinasian penyusunan naskah akademik;\n\r\n menyiapkan bahan dan melakukan evaluasi dan pelaporan di bidang pengembangan ilmu pengetahuan, teknologi dan inovasi; dan\n\r\n melakukan tugas kedinasan lain yang diberikan oleh pimpinan.\n\r\n \r\n Pasal 20 \r\n \r\n Subbidang Penerapan dan Perekayasaan Ilmu Pengetahuan, Teknologi Dan Inovasi, sebagaimana dimaksud dalam Pasal 17 ayat (1) huruf c mempunyai tugas, penyiapan bahan penyusunan kebijakan teknis, pengoordinasian dan pelaksanaan tugas, pembinaan teknis, pemantauan, evaluasi, dan pelaporan pelaksanaan tugas dukungan teknis di Bidang Penerapan dan Perekayasaan Ilmu Pengetahuan, Teknologi dan Inovasi.\n\r\n Tugas sebagaimana dimaksud pada ayat (1) meliputi :\n\r\n menyiapkan bahan perumusan kebijakan teknis di bidang penerapan dan perekayasaan ilmu pengetahuan, teknologi dan inovasi;\n\r\n menyiapkan bahan perekayasaan dan penerapan ilmu pengetahuan, teknologi dan inovasi tingkat Daerah;\n\r\n menyiapkan bahan dan melakukan evaluasi dan pelaporan di Bidang Penerapan dan Perekayasaan Ilmu Pengetahuan, Teknologi dan Inovasi;\n\r\n melakukan tugas kedinasan lain yang diberikan oleh pimpinan.",
+      "published_at": "2019-05-14 15:03:34"
+    },
+    {
+      "kategori": "berita",
+      "judul": "Bidang Infrastruktur dan Pengembangan Wilayah",
+      "slug": "bidang-infrastruktur-dan-pengembangan-wilayah",
+      "ringkasan": "Berdasarkan Peraturan Gubernur Jawa Tengah Nomor 80 Tahun 2016 Organisasi dan Tata Kerja  Bidang Infrastruktur dan Pengembangan Wilayah  Bappeda adalah:\n\r\n Pasal 35 \n\r\n\r\n \r\n Bidang Infrastruktur dan Pengembangan Wilayah,...",
+      "konten": "Berdasarkan Peraturan Gubernur Jawa Tengah Nomor 80 Tahun 2016 Organisasi dan Tata Kerja  Bidang Infrastruktur dan Pengembangan Wilayah  Bappeda adalah:\n\r\n Pasal 35 \n\r\n\r\n \r\n Bidang Infrastruktur dan Pengembangan Wilayah, merupakan unsur pelaksana di Bidang Infrastruktur dan Pengembangan Wilayah, berada di bawah dan bertanggung jawab kepada Kepala Badan.\n\r\n Bidang Infrastruktur dan Pengembangan Wilayah dipimpin oleh Kepala Bidang.\n\r\n \r\n  Pasal 36 \n\r\n Bidang Infrastruktur dan Pengembangan Wilayah sebagaimana dimaksud dalam Pasal 35 ayat (1) mempunyai tugas, penyusunan kebijakan teknis, pengoordinasian dan pelaksanaan togas, pembinaan teknis, pemantauan, evaluasi, dan pelaporan pelaksanaan tugas dukungan teknis di Bidang Infrastruktur dan Perhubungan, Pengembangan Wilayah, Permulciman dan Pertanahan, Sumber Daya Alam Dan Lingkungan Hidup.\n\r\n Pasal 37 \n\r\n Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 36, Bidang Infrastruktur dan Pengembangan Wilayah, menyelenggarakan fungsi:\n\r\n\r\n \r\n Penyiapan bahan penyusunan kebijakan teknis, pengoordinasian dan pelaksanaan ragas, pembinaan teknis, pemantauan, evaluasi, den pelaporan pelaksanaan tugas dukungan teknis di Bidang Infrastruktur dan Perhubungan;\n\r\n Penyiapan bahan penyusunan kebijakan teknis, pengoordinasian dan pelaksanaan tugas, pembinaan teknis, pemantauan, evaluasi, dan pelaporan pelaksanaan tugas dukungan teknis di Bidang Pengembangan Wilayah, Permukiman dan Pertanahan; dan\n\r\n Penyiapan bahan penyusunan kebijakan teknis, pengoordinasian dan pelaksanaan tugas, pembinaan teknis, pemantauan, evaluasi, dan pelaporan pelaksanaan tugas dukungan teknis di Bidang Sumber Daya Alain dan Lingkungan Hidup.\n\r\n \r\n Pasal 38 \n\r\n\r\n \r\n Bidang Infrastrulctur dan Pengembangan Wilayah, terdiri alas:\n\r\n \r\n \r\n Subbidang Intrastruktur dan Perhubungan;\n\r\n Subbidang Pengembangan Wilayah, Permulciman dan Pertanahan;\n\r\n Subbidang Sumber Daya Alam dan Lingkungan Hidup.\n\r\n \r\n \r\n Subbidang-subbidang sebagaimana dimaksud pada ayat (1), masing­-masing dipimpin oleh seorang Kepala Subbidang yang berada dibawah dan bertanggung jawab kepada Bidang Infrastruktur dan Pengembangan Wilayah.\n\r\n \r\n Pasal 39 \n\r\n\r\n \r\n Subbidang intrastruktur dan perhubungan, sebagaimana dimaksud dalam Pasal 38 ayat (1) huruf a mempunyai tugas, penyiapan bahan penyusunan kebijakan teknis, pengoordinasian dan pelaksanaan tugas, pembinaan telmis, pemantauan, evaluasi, dan pelaporan pelaksanaan tugas dukungan telmis di Bidang Intrastruktur dan Perhubungan.\n\r\n Tugas sebagaimana dimaksud pada ayat (1) meliputi:\n\r\n \r\n \n\r\n\r\n \r\n menyiapkan bahan perumusan kebijakan teknis di Bidang Intrastruktur dan Perhubungan;\n\r\n menyiapkan bahan pengoordinasian perencanaan lingkup kebinamargaan, keciptakaryaan, perhubungan, komunikasi dan informatika;\n\r\n menyiapkan bahan evaluasi clan pelaporan di Bidang Intrastruktur dan Perhubungan; dan\n\r\n melalculcan tugas kedinasan lain yang diberikan oleh pimpinan.\n\r\n \r\n Pasal 40 \n\r\n\r\n \r\n Subbidang Pengembangan Wilayah, Permukiman dan Pertanahan, sebagaimana dimaksud dalam Pasal 38 ayat (1) huruf b mempunyai tugas, penyiapan bahan penyusunan kebijakan teknis, pengoordinasian dan pelaksanaan tugas, pembinaan teknis, pemantauan, evaluasi, dan pelaporan pelaksanaan tugas dukungan teknis di Bidang Pengembangan Wilayah, Permulciman dan Pertanahan.\n\r\n Tugas sebagaimana dimaksud pada ayat (1) meliputi:\n\r\n \r\n \n\r\n\r\n \r\n menyiapkan bahan perumusan kebijakan teknis di Bidang Pengembangan Wilayah, Permukiman dan Pertanahan;\n\r\n menyiapkan bahan pengoordinasian perencanaan lingkup pengembangan wilayah, penataan ruang, perumahan rakyat dan kawasan permukiman, dan pertanahan;\n\r\n menyiapkan bahan evaluasi dan pelaporan di Bidang Pengembangan Wilayah, Permulciman dan Pertanahan; dan\n\r\n melakukan tugas kedinasan lain yang diberikan oleh pimpinan\n\r\n \r\n Pasal 41 \n\r\n\r\n \r\n Subbidang Sumber Daya Alam dan Lingkungan Hidup, sebagaimana dimaksud dalam Pasal 38 ayat (1) huruf c mempunyai tugas, penyiapan bahan penyusunan kebijakan teknis, pengoordinasian dan pelaksanaan tugas, pembinaan teknis, pemantauan, evaluasi, dan pelaporan pelaksanaan tugas dukungan teknis di bidang Subbidang sumber daya alam dan Iingkungan hidup.\n\r\n Tugas sebagaimana dimaksud pada ayat (1) meliputi :\n\r\n \r\n \n\r\n\r\n \r\n menyiapkan bahan perumusan kebijakan teknis di bidang sumber daya Warn dan lingkungan hidup;\n\r\n menyiapkan bahan pengoordinasian perencanaan lingkup pengairan, energi dan sumber daya mineral, kehutanan dan lingkungan hidup;\n\r\n menyiapkan bahan evaluasi dan pelaporan di bidang sumber daya alam dan lingkungan hidup; dan\n\r\n melakukan tugas kedinasan lain yang diberikan oleh pimpinan",
+      "published_at": "2019-05-14 15:12:33"
+    },
+    {
+      "kategori": "materi",
+      "judul": "MEMORI PERTANGGUNGJAWABAN KETUA DHARMA WANITA PERSATUAN BAPPEDA PROVINSI JAWA TENGAH",
+      "slug": "memori-pertanggungjawaban-ketua-dharma-wanita-persatuan-bappeda-provinsi-jawa-tengah",
+      "ringkasan": "Silahkan unduh file -> DOWNLOAD",
+      "konten": "Silahkan unduh file -> DOWNLOAD",
+      "published_at": "2019-07-23 13:10:25"
+    },
+    {
+      "kategori": "berita",
+      "judul": "Musrenbang dan Konsultasi Publik Rancangan Awal RKPD tahun 2020 Jawa Tengah",
+      "slug": "musrenbang-dan-konsultasi-publik-rancangan-awal-rkpd-tahun-2020-jawa-tengah",
+      "ringkasan": "TRIBUNJATENG.COM, KARANGANYAR - Pemerintah Provinsi Jawa Tengah menggelar Musyawarah Perencanaan Pembangunan (Musrenbang) dan Konsultasi Publik Rancangan Awal RKPD tahun 2020 di Lorin Hotel, Karanganyar, Kamis (14/2).\n\r\n...",
+      "konten": "TRIBUNJATENG.COM, KARANGANYAR - Pemerintah Provinsi Jawa Tengah menggelar Musyawarah Perencanaan Pembangunan (Musrenbang) dan Konsultasi Publik Rancangan Awal RKPD tahun 2020 di Lorin Hotel, Karanganyar, Kamis (14/2).\n\r\n Dalam acara tersebut membahasIsu stategis yang menyangkut soal Penanggulangan kemiskinan, Peningkatan kualitas dan daya saing SDM, Daya saing ekonomi dan peningkatan kesempatan berusaha.\n\r\n Keberlanjutan pembangunan dengan memperhatikan daya dukung lingkungan dan kelestarian Sumber Daya Alam (SDA), Kedaulatan pangan dan energi, Kesenjangan wilayah serta Tata kelola pemerintahan dan kondusivitas wilayah.\n\r\n Kepala Bappeda Provinsi Jawa Tengah, Sujarwanto Dwiatmoko mengungkapkan, kegiatan ini merupakan langkah awal Rencana Kerja Pembangunan Daerah (RKPD) 2020.\n\r\n \"Masyarakat dapat memberi masukan maupun saran, targetnya di 2020 adalah menaikan perekonomian dan kemiskinan,\" jelasnya\n\r\n Sementara itu, Gubernur Jawa Tengah, Ganjar Pranowo meminta peran aktif masyarakat untuk mengawasi pembangunan bersumber APBD dan APBN. Menurutnya, dibutuhkan saluran tepat guna melaporkan keluhan-keluhan.\n\r\n Adapun soal kondusivitas, Ganjar menyayangkan keluhan masyarakat, adanya orang iseng yang suka membakar. \"Kalau mau bakar itu sate,\" jelasnya\n\r\n Ganjar meminta kepada para masyarakat untuk meningkatkan Siskamling di wilayah masing-masing. \"Siskamling itu asik, bisa guyub, silaturahmi.\" Imbuhnya.\n\r\n Selain itu, apabila ada yang menemukan jalan berlubang, lihat dulu status jalannya. Selanjutnya soal keluhan tersebut bisa melapor ke Kades dulu lalu Bupati.\n\r\n Soal pendidikan juga menjadi pembahasan dalam forum tersebut, terutama etika dalam dunia pendidikan. Sudah saatnya mengevaulasi pendidikan saat ini. \"Kalau outputnya sekedar meluluskan rasanya kurang, nilai-nilai menjadi penting,\" paparnya.\n\r\n Direktur Jenderal Perimbangan Keuangan Kementrian Keuangan, Astera Primanto Bhakti, memberikan apresiasi soal membaiknya sinkronisasi kebijakan pemerintah pusat dengan pemerintah daerah. Meski belum sempurna, akan tetapi itu cukup berhasil guna menjadikan modal perencanaan dari tahun ke tahun. (Tribunjateng.com/ais)",
+      "published_at": "2019-02-14 18:00:04"
+    },
+    {
+      "kategori": "berita",
+      "judul": "Lingkar Tireman Diusulkan Jadi Jalan Nasional, Ini Pertimbangannya",
+      "slug": "lingkar-tireman-diusulkan-jadi-jalan-nasional-ini-pertimbangannya",
+      "ringkasan": "Rembang - Jalan lingkar alternatif Kabupaten Rembang diusulkan naik kelas menjadi jalan nasional. Tepatnya Jalan Pertigaan Soklin-Tireman-Ngotet, Perempatan Galonan-Mondoteko-Waru hingga Pertigaan Pentungan.\n\r\n\r\n\n\r\n\n\r\n \r...",
+      "konten": "Rembang - Jalan lingkar alternatif Kabupaten Rembang diusulkan naik kelas menjadi jalan nasional. Tepatnya Jalan Pertigaan Soklin-Tireman-Ngotet, Perempatan Galonan-Mondoteko-Waru hingga Pertigaan Pentungan.\n\r\n\r\n\n\r\n\n\r\n \r\n Kepala Dinas Pekerjaan Umum dan Penataan Ruang (DPUPR) Kabupaten Rembang Sugiarto mengungkapkan, pertimbangan usulan itu untuk mengantisipasi keberadaan Block Cepu dan Semen Gresik. Jadi, ruas jalan tersebut dinilai lebih tepat kalau diserahkan jalan nasional. Pertama lebih baik dari penanganan, karena dana lebih banyak dari APBN.\n\r\n\r\n \r\n\r\nBerikutnya akan menampung lebih banyak kendaraan berat. Ketiga akan meringankan beban daerah dalam hal pembiayaan. Kalau memungkinkan otomatis jalan akan dilebarkan, kalapun tidak ditingkatkan.\r\n\r\n\n\r\n \r\n ”Jalan lingkar ini baru kami serahkan sebulan yang lalu. Saat itu kami rapat di Bina Marga Provinsi difasilitasi Bappeda Provinsi Jateng,” katanya.\n\r\n Namun pengajuan kelas jalan belum serta merta diterima. Karena pemerintah pusat bisa menerima kalau masuk krirteria. Salah satunya lebar jalan harus memenuhi syarat. Untuk jalan nasional, idealnya kalau dua jalur 14 meter. Kalaupun 12 meter masih memungkinkan. Kemudian, lalu lalu lintas harian rata-rata cukup padat.\n\r\n Hanya terkait opsi ini DPU kabupaten Rembang belum melakukan pengecekan.”Kalau tidak masuk opsi pengajuan akan ditolak. Makanya akan kita lakukan pengecekan di lapangan. Tentu ini akan dilakukan survei,” terangnnya.\n\r\n Disinggung soal pembangunan jalan lingkar Rembang dari Kaliori sampai Lasem akan tetap berjalan. Karena wilayah Jawa Tengah bagian timur tinggal Kabupaten Rembang. Tetapi ke depan tidak melalui jalan yang sudah ada saat ini.\n\r\n Kalau menggunakan jalan sebelumnya kendalanya banyak. Pertama melebarkan kesulitan dan kedua biasanya masyarakat cenderung minta ganti rugi tinggi. Sehingga ini bakal merepotkan.\n\r\n ”Koordinasi dengan Bina Marga membuat jalan baru. Kira-kira lewatnya Kaliori-Rembang Kota hingga Lasem,” paparnya.\n\r\n Memang usulanya langsung melintas tiga kecamatan. Pertimbanganya kalau hanya Rembang, ke depan craudit-nya di Masjid Lasem sampai terminal. Sehingga ini tidak menyelesaikan persoalan.\n\r\n Sehingga, usulan itu sampai lingkar Lasem. Gambarannya di daerah Kiringan, Lasem turun kebawah sampai Tambak Gedungmulyo dan Tasiksono, Lasem. Tentu dari sisi pembangunannya pasti bertahap.\n\r\n ”Detail Engineering Design (DED) sudah jadi. Jadi tinggal Amdal dan studi Larap pembebasan lahan,” katanya.\n\r\n Mengenai usulan  dibuat fly over agar jalan Pantura Remban tidak terganggu, juga tak disetujui. Setelah diusulkan, rencananya dibuat perempatan sepidang. ”Dibangunnya jalan, otomatis truk dan bus lewat jalan lingkar. Pastinya jalan pantura menjadi lengang. Perkotaan juga tumbuh,” tutupnya.\n\r\n (ks/noe/lid/top/JPR)",
+      "published_at": "2019-04-09 02:00:37"
+    },
+    {
+      "kategori": "berita",
+      "judul": "ICW Menang Sengketa Informasi Publik",
+      "slug": "icw-menang-sengketa-informasi-publik-bpkp-harus-audit-bpjs-kesehatan",
+      "ringkasan": "ICW Menang Sengketa Informasi Publik, BPKP Harus Audit BPJS Kesehatan \n\r\n Suara.com -   Indonesia Corruption Watch atau  ICW  memenangkan sengketa informasi melawan Badan Pengawas Keuangan dan Pembangunan ( BPKP ) RI\n\r\n ...",
+      "konten": "ICW Menang Sengketa Informasi Publik, BPKP Harus Audit BPJS Kesehatan \n\r\n Suara.com -   Indonesia Corruption Watch atau  ICW  memenangkan sengketa informasi melawan Badan Pengawas Keuangan dan Pembangunan ( BPKP ) RI\n\r\n Persidangan sengketa informasi digelar di Jakarta pada Selasa (03/03/20), Komisi Informasi Pusat RI memutuskan dokumen hasil audit terkait  BPJS Kesehatan  sebagai informasi publik yang terbuka dan dapat diakses oleh publik luas.\n\r\n \"Dengan adanya putusan tersebut publik luas dapat mengakses hasil audit terkait BPJS Kesehatan. Tidak ada lagi alasan bagi BPKP atau instansi lain untuk menutup-nutupi informasi tersebut,\" kata Egi Primayogha, peneliti ICW dalam siaran pers yang diterima Suara.com, Rabu (4/3/2020) pagi.\n\r\n Putusan itu menjadi penting mengingat pengelolaan program Jaminan Kesehatan Nasional (JKN) oleh BPJS Kesehatan yang ditengarai menghadapi beragam masalah. Pemerintah baru-baru ini menaikkan tarif iuran kepesertaan BPJS. Langkah itu menimbulkan polemik dan mendapat penolakan dari sejumlah anggota DPR RI.\n\r\n Sebelumnya pengelolaan program JKN juga mendapat sorotan akibat defisit dan dana talangan yang diberikan oleh pemerintah.\n\r\n \"Audit yang dilakukan oleh BPKP adalah dasar bagi pemerintah untuk menentukan jumlah defisit dan memberikan dana talangan,\" terangnya.\n\r\n Egi menjelaskan, pada pertengahan tahun 2018, BPJS Kesehatan ditengarai mengalami defisit hingga sebesar Rp 10,98 triliun. Pemerintah melalui Kementerian Keuangan kemudian memberi dana talangan hingga Rp 4,9 triliun.\n\r\n Di tahun yang sama, defisit kembali ditemukan dengan sebesar Rp 6,12 triliun. Kementerian Keuangan kembali menyuntikkan dana talangan hingga Rp 5,2 triliun. Total dana talangan mencapai Rp 10,1 triliun.\n\r\n Sementara itu pada November 2019, pemerintah mengatakan akan kembali memberi dana talangan hingga Rp 14 triliun. Melalui itu diketahui bahwa dana talangan kepada BPJS sedikitnya mencapai Rp 22,1 triliun. Per-akhir Desember 2019, BPJS juga masih mengalami defisit sebesar Rp 15,5 triliun.\n\r\n \"Selama ini publik tidak pernah mengetahui secara detail dan rinci titik permasalahan dalam pengelolaan program JKN oleh BPJS Kesehatan,\" ujar dia.\n\r\n Oleh karena itu dengan dibukanya hasil audit terkait BPJS Kesehatan yang dilakukan oleh BPKP, publik dapat benar-benar mengetahui masalah pengelolaan dan menilai apakah langkah yang dilakukan pemerintah, termasuk kenaikan iuran adalah langkah yang patut. Sehingga pengawasan program JKN dapat dilakukan secara terang.\n\r\n Sebelumnya ICW mengajukan permohonan penyelesaian sengketa informasi kepada Komisi Informasi Pusat setelah BPKP menolak untuk memberikan dokumen hasil audit terkait BPJS Kesehatan. Alasan BPKP adalah informasi tersebut merupakan jenis informasi yang dikecualikan.\n\r\n \"Maka dari itu ICW meminta BPKP untuk mematuhi hasil putusan Komisi Informasi Pusat. BPKP mesti segera memberikan dokumen hasil audit terkait BPJS Kesehatan kepada ICW sebagai pemohon informasi publik,\" tandasnya.\n\r\n (Bangun Santoso | Erick Tanjung Rabu, 04 Maret 2020)",
+      "published_at": "2020-03-04 10:52:52"
+    },
+    {
+      "kategori": "berita",
+      "judul": "RAPAT RUTIN PPID BAPPEDA JATENG",
+      "slug": "rapat-rutin-ppid-bappeda-jateng",
+      "ringkasan": "SEMARANG - 6 Juni 2020. Pelaksanaan Rapat bulanan diikuti oleh Kasubag umpeg dan Sekban Bappeda Provinsi Jawa Tengah beserta tim PPID membahas website ppid, bappeda dan persiapan Webinar.",
+      "konten": "SEMARANG - 6 Juni 2020. Pelaksanaan Rapat bulanan diikuti oleh Kasubag umpeg dan Sekban Bappeda Provinsi Jawa Tengah beserta tim PPID membahas website ppid, bappeda dan persiapan Webinar.",
+      "published_at": "2020-09-03 08:43:57"
+    },
+    {
+      "kategori": "berita",
+      "judul": "STUDY BANDING TVRI YOGYAKARTA",
+      "slug": "study-banding-tvri-yogyakarta",
+      "ringkasan": "September 3, 2020. Pelaksanaan Study banding dengan TVRI Yogyakarta dalam penajaman materi konten sosial media terutama untuk video dokumentasi yang layak di tonton semua umur bermanfaat dan tentunya tetap menyampaikan p...",
+      "konten": "September 3, 2020. Pelaksanaan Study banding dengan TVRI Yogyakarta dalam penajaman materi konten sosial media terutama untuk video dokumentasi yang layak di tonton semua umur bermanfaat dan tentunya tetap menyampaikan pesan-pesan yang baik. dihadiri seluruh jajaran pimpinan TVRI dan tim PPID Bappeda Provinsi Jawa tengah.",
+      "published_at": "2020-09-03 08:52:51"
+    },
+    {
+      "kategori": "berita",
+      "judul": "Pembahasan Pengisian SAQ",
+      "slug": "pembahasan-pengisian-saq",
+      "ringkasan": "Pembahasan SAQ (Self Assement Question) tahun 2020, dalam rangka memenuhi kebutuhan data sesuai dengan aturan undang-undang keterbukaan informasi. Telah hadir dari berbagai bidang yang tergabung dalam tim PPID.",
+      "konten": "Pembahasan SAQ (Self Assement Question) tahun 2020, dalam rangka memenuhi kebutuhan data sesuai dengan aturan undang-undang keterbukaan informasi. Telah hadir dari berbagai bidang yang tergabung dalam tim PPID.",
+      "published_at": "2020-09-16 12:17:19"
+    },
+    {
+      "kategori": "berita",
+      "judul": "KETERBUKAAN INFORMASI DI ERA DIGITAL",
+      "slug": "keterbukaan-informasi-di-era-digital",
+      "ringkasan": "Berdasarkan UU 14 Tahun 2008 bahwa Informasi Publik adalah informasi yang dihasilkan, disimpan, dikelola, dikirim, dan/atau diterima oleh suatu badan publik yang berkaitan dengan penyelenggara dan penyelenggaraan negara ...",
+      "konten": "Berdasarkan UU 14 Tahun 2008 bahwa Informasi Publik adalah informasi yang dihasilkan, disimpan, dikelola, dikirim, dan/atau diterima oleh suatu badan publik yang berkaitan dengan penyelenggara dan penyelenggaraan negara dan/atau penyelenggara dan penyelenggaraan badan publik lainnya yang sesuai dengan Undang-Undang ini serta informasi lain yang berkaitan dengan kepentingan publik.\n\r\n Badan Publik adalah lembaga eksekutif, legislatif, yudikatif, dan badan lain yang fungsi dan tugas pokoknya berkaitan dengan penyelenggaraan negara, yang sebagian atau seluruh dananya bersumber dari Anggaran Pendapatan dan Belanja Negara dan/atau Anggaran Pendapatan dan Belanja Daerah, atau organisasi nonpemerintah sepanjang sebagian atau seluruh dananya bersumber dari Anggaran Pendapatan dan Belanja Negara dan/atau Anggaran Pendapatan dan Belanja Daerah, sumbangan masyarakat, dan/atau luar negeri.\n\r\n Berkembangnya sarana informasi, membuat pemerintah juga menggunakan sosial media sebagai sarana penyampai informasi di Era Digital ini. Situs Instagram, Facebook dan Twitter menjadi sarana alternatif untuk menyampaikan informasi publik. Contohnya Pemblokiran aplikasi TIK TOK oleh Menkominfo, Informasi tersebut cepat tersebar luas dikalangan masyarakat salah satunya karena peran media sosial baik Instagram ataupun Facebook. Media sosial menjadi alternatif penyampai informasi karena banyak masyarakat Indonesia yang menggunakan sosial media, sehingga informasi didapat dengan mudah dan cepat.\n\r\n Secara umum, era digital adalah suatu kondisi kehidupan atau zaman dimana semua kegiatan yang mendukung kehidupan sudah dipermudah dengan adanya teknologi. Bisa juga dikatakan bahwa era digital hadir untuk menggantikan beberapa teknologi masa lalu agar jadi lebih praktis dan modern.\n\r\n Tidak bisa dipungkiri lagi, perkembangan era digital terbukti mampu membuka banyak kesempatan untuk berkembang. Banyak jenis profesi baru muncul seiring dengan meningkatnya kebutuhan.\n\r\n Sebagai generasi milenial, Sahabat Qwords juga bisa ikut menikmati berbagai kemudahan digital yang ditawarkan. Misalnya dengan cara membuat website untuk jualan. Anda bisa memanfaatkan layanan Hosting Murah dari Qwords.com sebagai modal awal. Dengan begitu, bisnis Anda akan terlihat semakin profesional di mata calon pelanggan.\n\r\n Hal itu merupakan keuntungan bagi masyarakat karena dapat tercapainya hak memperoleh informasi, namun tidak hanya masyarakat, pemerintah juga mendapat keuntungan dari penyebaran informasi tersebut seperti tersampaikannya informasi dan kebijakan yang dibuat oleh Pemerintah untuk masyarakat dan terlaksananya amanat dari UU KIP tersebut.",
+      "published_at": "2021-01-29 16:07:11"
+    },
+    {
+      "kategori": "berita",
+      "judul": "IMPLEMENTASI PARLEMEN DIGITAL DI DPRD JATENG",
+      "slug": "implementasi-parlemen-digital-di-dprd-jateng",
+      "ringkasan": "Selama ini kita mengenal istilah parlemen (DPR) dan parlemen jalanan. Sekarang ada istilah baru lagi: parlemen digital atau demokrasi digital. \n\r\n Menurut Managing Director  Center for Digital Society  (CfDS) Fisipol UGM...",
+      "konten": "Selama ini kita mengenal istilah parlemen (DPR) dan parlemen jalanan. Sekarang ada istilah baru lagi: parlemen digital atau demokrasi digital. \n\r\n Menurut Managing Director  Center for Digital Society  (CfDS) Fisipol UGM, Dedy Permadi, demokrasi digital atau parlemen digital menjadi pilihan banyak pihak dalam memengaruhi kebijakan politik pemerintah.\n\r\n Dulu orang harus mengartikulasikan kepentingan melalui wakil rakyat (DPR). Jika jalan sudah buntu mereka demo, sekarang ada cara lain tidak perlu demo, tidak perlu berpanas-panasan, mereka bisa bikin petisi online. Petisi online menggalang sebanyak-banyaknya dukungan sehingga suaranya mendapat peluang untuk didengar pemerintah.\n\r\n Sekretariat DPRD (Setwan) Provinsi Jawa Tengah berupaya meningkatkan performa kinerja dan transparansi lembaga kedewanan. Salah satunya yaitu dengan mempersiapkan sistem informasi pelayanan dewan (Sipelawan).\n\r\n Untuk menuju parlemen digital, transparansi atau keterbukaan atas informasi mengenai aktivitas kedewanan itu penting. Jadi, diharapkan Sipelawan ini langkah besar untuk mempermudah masyarakat mengaksesnya.\n\r\n Sipelawan merupakan sistem informasi dan manajemen yang memberikan informasi mengenai proses penyusunan Peraturan Daerah, penyampaian aspirasi melalui DPRD, pengaduan masalah seputar Jateng hingga arsip DPRD Provinsi Jateng. Sistem tersebut disebut mampu menjadi penjembatan antara masyarakat dengan DPRD.\n\r\n Saat ini setwan tengah meningkatkan kualitasnya demi mewujudkan cita-cita sebagai parlemen digital Sipelawan. Adapun di dalam Sipelawan terdapat berbagai sistem, meliputi e-Legislasi yaitu sistem informasi proses penyusunan Perda, SIKD yaitu sistem informasi kearsipan daerah, data center sistem pengelolaan pusat informasi, e-Aspirasi yaitu sistem informasi penyampaian aspirasi masyarakat, e-Wadul Dewan yaitu sistem informasi laporan masyarakat, dan e-SPT yaitu sistem informasi perjalanan dinas.\n\r\n Pemerintah diharapkan mulai memikirkan satu sistem baru dalam menyambut kehadiran parlemen digital ini. Sebab, parlemen jalanan (demonstrasi) dan parlemen senayan (DPR) sudah memiliki mekanisme dan UU yang jelas.\n\r\n Parlemen digital ini belum ada perangkatnya dan lembaganya, oleh karenanya kita perlu belajar dari PemerintahPprovinsi DKI Jakarta yang telah melakukan semua itu.",
+      "published_at": "2021-01-29 16:09:21"
+    },
+    {
+      "kategori": "berita",
+      "judul": "PARTAI SEBAGAI BADAN PUBLIK",
+      "slug": "partai-sebagai-badan-publik",
+      "ringkasan": "Partai politik (Parpol) sejatinya adalah lembaga politik milik publik. Sebab, raison d’etre atau alasan mengadanya partai politik adalah melayani kepentingan umum dimana UU Parpol, tujuan Parpol bersifat publik, yaitu me...",
+      "konten": "Partai politik (Parpol) sejatinya adalah lembaga politik milik publik. Sebab, raison d’etre atau alasan mengadanya partai politik adalah melayani kepentingan umum dimana UU Parpol, tujuan Parpol bersifat publik, yaitu memperjuangkan dan membela kepentingan politik anggota, masyarakat, bangsa dan negara.\n\r\n Tanpa kehadiran partai yang berjuang untuk kepentingan publik, sulit untuk berharap ada perbaikan pada kehidupan berbangsa dan bernegara karena ada kemendesakan untuk memperjuangkan agar partai politik menjadi badan publik. Tentu saja, itu tidak gampang, tetapi harus diperjuangkan.\n\r\n Pertama , memastikan kemandirian partai politik dalam hal pendanaan. Sudah saatnya mendorong semua partai untuk menghidupkan iuran anggotanya.\n\r\n Anggaplah satu partai punya kader dan anggota sebanyak 700 ribu orang. Anggaplah iurannya sebesar Rp 10 ribu, maka iurang yang terkumpul bisa mencapai Rp 7 milyar. Setidaknya, anggaran segitu sudah bisa membiayai operasional partai.\n\r\n Selain itu, sumbangan dari pihak ketiga, baik pengusaha maupun pihak lain yang berduit, harus dibatasi dan dibuat transparan. Untuk ini, UU nomor 2 tahun 2011 tentang perubahan UU Pemilu sudah membuat batasan sumbangan dari pihak luar: individu maksimal Rp 1 milyar, sedangkan badan usaha maksimal Rp 7,5 milyar.\n\r\n Ide pembiayaan partai oleh Negara juga patut didukung. Setidaknya, ketika mendapat pembiayaan dari Negara, ada hak publik untuk menagih partai agar membuka laporan keuangannya. Dan yang terpenting juga, publik berhak menagih dan mengevaluasi kinerja partai.\n\r\n Kedua , mendemokratiskan kehidupan partai. Agar partai tak lagi menjadi milik pribadi. Agar partai tak ubahnya perusahaan milik keluarga. Agar regenerasi kepemimpinan partai tak lagi seperti pewarisan takhta raja-raja di masa lampau.\n\r\n Tentu saja ini tidak mudah. Menyerukan demokrasi internal kepada partai-partai itu ibarat berseru-seru di tengah padang pasir. Tapi, mau bagaimana lagi, ini harus dilakukan dan diperjuangkan.\n\r\n Harus ada kondisi yang memungkinkan pengambilan kebijakan partai tidak lagi tersentralisasi di tangan segelintir orang, atau badan  super-power , melainkan di tangan seluruh anggota lewat mekanisme yang demokratis. Kemudian, regenerasi kepemimpinan partai juga terbuka ke seluruh kader partai.\n\r\n Ketiga, memperjuangkan berdirinya partai alternatif. Sebuah partai yang dikelola secara modern dan demokratis, yang bekerja untuk kepentingan publik.\n\r\n Tentu saja, membangun partai alternatif tidak gampang, di tengah situasi yang segalanya membutuhkan uang, apalagi diperhadapkan dengan batasan-batasan demokrasi yang formalistik: persyaratan pendirian partai, persyaratan partai peserta pemilu, dan lain sebagainya.\n\r\n Tetapi bukan berarti tidak mungkin. Suburnya ketidakkepercayaan rakyat terhadap partai-partai yang ada adalah basis sosial untuk pendirian partai alternatif.",
+      "published_at": "2021-01-29 16:10:41"
+    },
+    {
+      "kategori": "berita",
+      "judul": "Uji Konsekuensi Bappeda Prov. Jateng",
+      "slug": "uji-konsekuensi-bappeda-prov-jateng",
+      "ringkasan": "Pelaksanaan Uji Konsekuensi dari Bappeda Provinsi Jawa Tengah. \r\n\r\n Download SK DIK",
+      "konten": "Pelaksanaan Uji Konsekuensi dari Bappeda Provinsi Jawa Tengah. \r\n\r\n Download SK DIK",
+      "published_at": "2021-02-24 12:59:35"
+    },
+    {
+      "kategori": "materi",
+      "judul": "PEMBENTUKAN TIM PENCEGAHAN DAN PENGENDALIAN COVID19",
+      "slug": "pembentukan-tim-pencegahan-dan-pengendalian-covid19",
+      "ringkasan": "PEMBENTUKAN TIM PENCEGAHAN DAN PENGENDALIAN COVID19",
+      "konten": "PEMBENTUKAN TIM PENCEGAHAN DAN PENGENDALIAN COVID19",
+      "published_at": "2021-09-03 13:36:07"
+    },
+    {
+      "kategori": "berita",
+      "judul": "Rapat Bulanan PPID Bappeda Prov. Jateng",
+      "slug": "rapat-bulanan-ppid-bappeda-prov-jateng",
+      "ringkasan": "Rapat Bulanan PPID Bappeda Provinsi Jawa Tengah, dilaksanakan di gedung Bappeda Provinsi Jawa Tengah lantai 6B",
+      "konten": "Rapat Bulanan PPID Bappeda Provinsi Jawa Tengah, dilaksanakan di gedung Bappeda Provinsi Jawa Tengah lantai 6B",
+      "published_at": "2021-06-17 14:26:29"
+    },
+    {
+      "kategori": "berita",
+      "judul": "RAPAT PENGISIAN SAQ TAHUN 2021",
+      "slug": "rapat-pengisian-saq-tahun-2021",
+      "ringkasan": "Rapat Pengisiam SAQ (Self Assesment Question) dihadiri oleh sekretaris Bappeda dan Sekretaris PPID Pembantu Bappeda Provinsi Jawa Tengah",
+      "konten": "Rapat Pengisiam SAQ (Self Assesment Question) dihadiri oleh sekretaris Bappeda dan Sekretaris PPID Pembantu Bappeda Provinsi Jawa Tengah",
+      "published_at": "2021-09-06 13:59:37"
+    },
+    {
+      "kategori": "berita",
+      "judul": "STANDAR PELAYANAN PUBLIK",
+      "slug": "standar-pelayanan-publik",
+      "ringkasan": "SK STANDART PELAYANAN PUBLIK BAPPEDA PROVINSI JAWA TENGAH\r\n\r\n DOWNLOAD",
+      "konten": "SK STANDART PELAYANAN PUBLIK BAPPEDA PROVINSI JAWA TENGAH\r\n\r\n DOWNLOAD",
+      "published_at": "2021-11-17 10:27:52"
+    },
+    {
+      "kategori": "berita",
+      "judul": "Uji Konsekuensi Atas Informasi pada Badan Publik Tahun 2022",
+      "slug": "uji-konsekuensi-atas-informasi-pada-badan-publik-tahun-2022",
+      "ringkasan": "Pada tanggal 22 Maret 2022 telah dilaksanakan Uji Konsekuensi di BAPPEDA Provinsi Jawa Tengah yang dipimpin oleh Sekretaris BAPPEDA, Ibu Nomastuti Junita Dewi, S.E.,M.M. yang membahas Daftar Informasi Publik (DIP) dan Da...",
+      "konten": "Pada tanggal 22 Maret 2022 telah dilaksanakan Uji Konsekuensi di BAPPEDA Provinsi Jawa Tengah yang dipimpin oleh Sekretaris BAPPEDA, Ibu Nomastuti Junita Dewi, S.E.,M.M. yang membahas Daftar Informasi Publik (DIP) dan Daftar Informasi Dikecualikan (DIK) tahun 2022.",
+      "published_at": "2022-03-23 07:56:14"
+    },
+    {
+      "kategori": "berita",
+      "judul": "TATA CARA AKURASI INFORMASI PUBLIK",
+      "slug": "tata-cara-akurasi-informasi-publik",
+      "ringkasan": "TATA CARA AKURASI INFORMASI PUBLIK",
+      "konten": "TATA CARA AKURASI INFORMASI PUBLIK",
+      "published_at": "2022-10-10 08:42:24"
+    },
+    {
+      "kategori": "berita",
+      "judul": "Uji Konsekuensi dan Klasifikasi Informasi PPID Pelaksana",
+      "slug": "1833-2",
+      "ringkasan": "Undang – Undang Nomor 14 Tahun 2008 tentang Keterbukaan Informasi Publik mencakup pengklasifikasian informasi dimana yaitu terdiri dari informasi yang harus disediakan dan diumumkan secara berkala, informasi publik yang ...",
+      "konten": "Undang – Undang Nomor 14 Tahun 2008 tentang Keterbukaan Informasi Publik mencakup pengklasifikasian informasi dimana yaitu terdiri dari informasi yang harus disediakan dan diumumkan secara berkala, informasi publik yang wajib diumumkan secara serta merta, informasi publik yang wajib tersedia setiap saat dan informasi publik yang dikecualikan.\r\nKetika Badan Publik menyatakan informasi publik tertentu dikecualikan, maka pengecualian tersebut harus didasarkan pada pengujian konsekuensi. Uji Konsekuensi Informasi adalah proses pengujian yang wajib dilakukan oleh badan publik terhadap informasi yang dihasilkan, disimpan, dikelola, dikirim, dan/atau diterima sebelum menolak permohonan informasi publik dari pemohon informasi publik atas dasar pengecualian karena bersifat rahasia sesuai undang – undang, kapatutan, dan kepentingan umum sebagaimana diatur dalam Undang – Undang Nomor 14 Tahun 2008.\r\nBappeda Provinsi Jawa Tengah mengadakan uji konsekuensi di Ruang Bappeda Provinsi Jawa Tengah, Senin (07/03). Uji konsekuensi dilakukan sebagai bentuk kepatuhan terhadap Undang-Undang No. 14/2008 tentang Keterbukaan Informasi Publik. Kegiatan ini bertujuan untuk memastikan bahwa informasi mengenai kebijakan yang dimiliki oleh Bappeda Provinsi Jawa Tengah yang tersampaikan ke publik tidak terbentur dengan informasi yang dikecualikan.\r\nKegiatan yang dipimpin oleh Sekretaris Bappeda Jawa Tengah selaku Ketua PPID Bappeda selaku penguji ini mengundang Bidang-bidang dan Sub Bidang serta Sub Koordinator yang ada di Bappeda Jateng untuk melakukan uji konsekuensi.",
+      "published_at": "2023-03-06 15:25:55"
+    }
+  ],
+  "polls": [
+    {
+      "pertanyaan": "Bagaimana Kelengkapan Data di PPID BAPPEDA JATENG?",
+      "options": [
+        {
+          "id": "1",
+          "label": "Sangat Lengkap",
+          "votes": 0
+        },
+        {
+          "id": "2",
+          "label": "Cukup Lengkap",
+          "votes": 0
+        },
+        {
+          "id": "3",
+          "label": "Kurang Lengkap",
+          "votes": 0
+        }
+      ]
+    }
+  ]
+}
